@@ -1,0 +1,14 @@
+name: Hello World Workflow  # Workflow name
+
+# Trigger workflow on push events to the repository
+on: [push]
+
+jobs:
+  say-hello: # Job name
+    runs-on: ubuntu-latest  # Use the latest Ubuntu runner
+
+    steps:
+
+      # Step 1: Run a simple Hello World command
+      - name: Print Hello World
+        run: echo "Hello World from GitHub Actions 🚀"
